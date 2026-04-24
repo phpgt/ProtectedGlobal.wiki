@@ -35,7 +35,7 @@ $globals = [
 ];
 ```
 
-The keys matter here. They should match the superglobal names that will later be overridden.
+The keys should match the superglobal names that will later be overridden.
 
 ## 4. Optionally define a whitelist
 

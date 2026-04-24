@@ -17,13 +17,6 @@ This library replaces selected superglobals with `GT\ProtectedGlobal\ProtectedGl
 - Throws a dedicated exception when blocked global access is attempted.
 - Leaves clear debug output behind when a protected global is dumped accidentally.
 
-## Recommended reading order
-
-1. [[Quick start guide]]
-2. [[Whitelisting superglobals]]
-3. [[Understanding the ProtectedGlobal object]]
-4. [[API reference]]
-
 ## A small example
 
 ```php

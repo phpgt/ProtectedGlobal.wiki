@@ -1,5 +1,3 @@
-This library has a deliberately small public API.
-
 ## `GT\ProtectedGlobal\Protection`
 
 `Protection` is the orchestration class. In normal usage we create one instance, call `removeGlobals()`, then pass the result to `overrideInternals()`.

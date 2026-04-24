@@ -49,16 +49,6 @@ var_dump($_GET);
 
 The object includes the warning text and any whitelisted values in its debug information.
 
-## What it does not try to be
-
-`ProtectedGlobal` is not a full array replacement for every PHP array function.
-
-- It is not designed for iteration-based workflows.
-- It is not intended as a generic container object.
-- It is not a request abstraction.
-
-Its only purpose is to stand in the way when code reaches for globals that should no longer be part of the normal control flow.
-
 ---
 
 Next: [[API reference]]
